@@ -5630,7 +5630,7 @@ end)
 Combat = {
 	HitboxSize = 10,
 	HitboxMinSize = 10,
-	HitboxMaxSize = 20,
+	HitboxMaxSize = 500,
 	HitboxTransparency = 0.7,
 	HitboxColor = Color3.fromRGB(0, 170, 255),
 	HitboxExpanded = false,
