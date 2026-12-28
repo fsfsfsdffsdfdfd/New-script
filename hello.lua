@@ -11115,7 +11115,7 @@ AddButton(TabItems, "Meteor Crate", "Teleports to nearest meteor crate", "box", 
 AddButton(TabTeleports, "Teleport On School Bus", "Teleports you on top of the school bus", "bus-front", Teleport.ToSchoolBusTop)
 
 -- Combat
-AddSlider(TabCombat, "Hitbox Size", "Adjust hitbox size (10-20)", Combat.HitboxMinSize, Combat.HitboxMaxSize, Combat.HitboxSize, 1, Combat.SetHitboxSize)
+AddSlider(TabCombat, "Hitbox Size", "Adjust hitbox size (10-100)", Combat.HitboxMinSize, Combat.HitboxMaxSize, Combat.HitboxSize, 1, Combat.SetHitboxSize)
 AddToggle(TabCombat, "Expand Hitbox", "Applies expanded hitbox to players", false, Combat.SetHitboxExpanded, "ExpandHitbox")
 AddToggle(TabCombat, "Visualize Hitboxes", "Shows neon hitbox preview", Combat.HitboxVisible, Combat.SetHitboxVisible, "VisualizeHitboxes")
 AddToggle(TabCombat, "Slap Aura", "Slaps valid nearby match players", false, Combat.SetSlapAura, "SlapAura")
